@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.amicideltesoro.it/sitemap.xml
